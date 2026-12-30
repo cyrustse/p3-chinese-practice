@@ -74,6 +74,46 @@ export const PASSAGES = {
       '在郊野公園裏，我們可以沿著家樂徑漫步，欣賞青翠的山巒和清澈的溪水，有時還能看見松鼠在樹梢跳躍，或是色彩斑斕的蝴蝶在花叢間飛舞。',
       '不過，遊覽郊野公園時，我們必須遵守「自己垃圾自己帶走」的守則，也不要隨意採摘野花或餵飼野生動物，這樣才能保護美麗的大自然，讓動植物安心生長。'
     ]
+  },
+  p3: {
+      "id": "p3",
+      "title": "《小蜜蜂與大熊》",
+      "tag": "寓言故事・互助分享",
+      "paragraphs": [
+          "森林裏住著一隻愛吃蜂蜜的大熊，和一群勤勞的小蜜蜂。以前大熊總想趁小蜜蜂不在時偷吃蜂蜜，結果每次都被蜜蜂追得滿山跑。",
+          "有一天，暴風雨把蜜蜂的蜂巢吹落到河邊的泥地裏。大熊看見了，連忙走過去，用粗壯的手臂小心翼翼地把蜂巢抱起來，放回高高的樹枝上。",
+          "小蜜蜂們非常感謝大熊，從此每天都會送給他一小罐香甜的蜂蜜；而大熊也成了蜂巢的守護者，再也不偷吃蜂蜜了。大家都成了森林裏的好朋友。"
+      ]
+  },
+  p4: {
+      "id": "p4",
+      "title": "《愛護我們的眼睛》",
+      "tag": "說明短文・健康生活",
+      "paragraphs": [
+          "眼睛是我們探索世界的重要窗口，讓我們能夠看清五彩繽紛的風景、閱讀有趣的圖書。",
+          "可是，如果我們經常在光線不足的地方看書，或者長時間近距離盯著平板電腦和手機螢幕，眼睛就很容易感到疲勞，甚至出現近視。",
+          "為了保護視力，我們應該遵守「三個一」原則：眼離書本一尺、胸離桌邊一拳、手離筆尖一寸。每閱讀三十分鐘，就應該遠眺綠色植物，讓眼睛好好休息。"
+      ]
+  },
+  p5: {
+      "id": "p5",
+      "title": "《中秋節的燈籠》",
+      "tag": "生活記敘・中華文化",
+      "paragraphs": [
+          "農曆八月十五是中華民族的傳統節日——中秋節。這一天，月亮又圓又亮，象徵著一家人團圓美滿。",
+          "晚上，我和弟弟提著爺爺親手製作的小兔燈籠，和父母一起到公園賞月。微風輕輕吹過，樹影婆娑，公園裏到處都是小朋友的歡笑聲。",
+          "我們坐在草地上，一邊品嚐香甜的月餅和清涼的柚子，一邊聽爺爺講「嫦娥奔月」的神話故事。這個溫馨的中秋夜令我十分難忘。"
+      ]
+  },
+  p6: {
+      "id": "p6",
+      "title": "《小水滴的旅行》",
+      "tag": "自然科普・環境知識",
+      "paragraphs": [
+          "在大海裏，住著一顆好奇的小水滴。一天早上，太陽公公發出溫暖的陽光，把小水滴照得暖洋洋的。小水滴變得越來越輕，慢慢化作水蒸氣，飛上了藍天。",
+          "在天空中，它遇見了許多小水滴朋友，大家聚在一起，變成了一朵朵潔白的雲。後來氣溫變冷，雲朵變得沉重起來，小水滴便化作雨點，紛紛落回大地。",
+          "雨點滋潤了乾渴的泥土和花草，最後又順著小溪流回大海，準備開始下一次奇妙的旅行。"
+      ]
   }
 };
 
@@ -667,5 +707,1906 @@ export const QUESTIONS = [
     steps: [
       '第 2 段提及在郊野公園能看見「松鼠」和「蝴蝶」，第 3 段提及「野生動物」，全文沒有提及「大熊貓」。'
     ]
+  },
+  {
+      "id": "c34",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "錯別字辨析",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "下列哪一個詞語「沒有」錯別字？",
+      "options": [
+          "再接再厲",
+          "再接再勵",
+          "在接再厲",
+          "再接再利"
+      ],
+      "answer": "再接再厲",
+      "steps": [
+          "「再接再厲」的「厲」指磨礪、奮勉，不可寫成「勵」或「利」。"
+      ]
+  },
+  {
+      "id": "c35",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "錯別字辨析",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "下列哪一個詞語「沒有」錯別字？",
+      "options": [
+          "刻苦耐勞",
+          "克苦耐勞",
+          "刻苦耐牢",
+          "刻苦奈勞"
+      ],
+      "answer": "刻苦耐勞",
+      "steps": [
+          "「刻苦耐勞」指不怕艱苦和勞累。"
+      ]
+  },
+  {
+      "id": "c36",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "錯別字辨析",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "下列哪一個詞語「沒有」錯別字？",
+      "options": [
+          "不厭其煩",
+          "不厭其凡",
+          "不厭奇煩",
+          "不燕其煩"
+      ],
+      "answer": "不厭其煩",
+      "steps": [
+          "「不厭其煩」指不嫌煩瑣，很有耐性。"
+      ]
+  },
+  {
+      "id": "c37",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "錯別字辨析",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "下列哪一個詞語「沒有」錯別字？",
+      "options": [
+          "一絲不苟",
+          "一絲不夠",
+          "一私不苟",
+          "一絲不狗"
+      ],
+      "answer": "一絲不苟",
+      "steps": [
+          "「一絲不苟」形容做事十分認真細心。"
+      ]
+  },
+  {
+      "id": "c38",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "錯別字辨析",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "下列哪一個詞語「沒有」錯別字？",
+      "options": [
+          "聚精會神",
+          "巨精會神",
+          "聚精匯神",
+          "聚清會神"
+      ],
+      "answer": "聚精會神",
+      "steps": [
+          "「聚精會神」指集中精神。"
+      ]
+  },
+  {
+      "id": "c39",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "錯別字辨析",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "下列哪一個詞語「有」錯別字？",
+      "options": [
+          "興高采烈",
+          "專心致志",
+          "大驚小怪",
+          "穿流不息"
+      ],
+      "answer": "穿流不息",
+      "steps": [
+          "正確寫法應為「川流不息」（「川」指河流）。"
+      ]
+  },
+  {
+      "id": "c40",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "錯別字辨析",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "下列哪一個詞語「有」錯別字？",
+      "options": [
+          "迫不及待",
+          "迫不急待",
+          "不約而同",
+          "津津有味"
+      ],
+      "answer": "迫不急待",
+      "steps": [
+          "正確寫法應為「迫不及待」（急切得等不及）。"
+      ]
+  },
+  {
+      "id": "c41",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "錯別字改正",
+      "type": "text",
+      "inComprehensive": false,
+      "prompt": "改正句中的錯別字：「我們必需要準時上學。」（只需填寫正確的 1 個字）",
+      "answers": [
+          "須"
+      ],
+      "placeholder": "輸入正確的字",
+      "steps": [
+          "「必須」表示一定要，不可寫作「必需」。"
+      ]
+  },
+  {
+      "id": "c42",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "錯別字改正",
+      "type": "text",
+      "inComprehensive": false,
+      "prompt": "改正句中的錯別字：「這本書的內容十分豐冨。」（只需填寫正確的 1 個字）",
+      "answers": [
+          "富"
+      ],
+      "placeholder": "輸入正確的字",
+      "steps": [
+          "「豐富」的「富」是寶蓋頭（宀），不是「冨」。"
+      ]
+  },
+  {
+      "id": "c43",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "錯別字改正",
+      "type": "text",
+      "inComprehensive": false,
+      "prompt": "改正句中的錯別字：「哥哥在運動會上獲得冠車。」（只需填寫正確的 1 個字）",
+      "answers": [
+          "軍"
+      ],
+      "placeholder": "輸入正確的字",
+      "steps": [
+          "「冠軍」的「軍」是禿寶蓋（冖），不是「車」。"
+      ]
+  },
+  {
+      "id": "c44",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "錯別字改正",
+      "type": "text",
+      "inComprehensive": false,
+      "prompt": "改正句中的錯別字：「媽媽買了一斤新蘚的蘋果。」（只需填寫正確的 1 個字）",
+      "answers": [
+          "鮮"
+      ],
+      "placeholder": "輸入正確的字",
+      "steps": [
+          "「新鮮」的「鮮」左邊是「魚」，右邊是「羊」。"
+      ]
+  },
+  {
+      "id": "c45",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "錯別字改正",
+      "type": "text",
+      "inComprehensive": false,
+      "prompt": "改正句中的錯別字：「這道謎語真有取，大家猜了很久。」（只需填寫正確的 1 個字）",
+      "answers": [
+          "趣"
+      ],
+      "placeholder": "輸入正確的字",
+      "steps": [
+          "「有趣」的「趣」是「走」字部，表示趣味。"
+      ]
+  },
+  {
+      "id": "c46",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "部首認識",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「晴朗」的「晴」字，它的部首是什麼？",
+      "options": [
+          "日",
+          "青",
+          "月",
+          "目"
+      ],
+      "answer": "日",
+      "steps": [
+          "「晴」與太陽、天氣有關，部首是「日」部。"
+      ]
+  },
+  {
+      "id": "c47",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "部首認識",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「海洋」的「洋」字，它的部首是什麼？",
+      "options": [
+          "羊",
+          "水",
+          "口",
+          "土"
+      ],
+      "answer": "水",
+      "steps": [
+          "「洋」左邊是三點水（氵），部首是「水」部。"
+      ]
+  },
+  {
+      "id": "c48",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "部首認識",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「草地」的「草」字，它的部首是什麼？",
+      "options": [
+          "早",
+          "十",
+          "艸",
+          "木"
+      ],
+      "answer": "艸",
+      "steps": [
+          "「草」上方是草字頭（艹），屬於「艸」部。"
+      ]
+  },
+  {
+      "id": "c49",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "部首認識",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「寫信」的「信」字，它的部首是什麼？",
+      "options": [
+          "言",
+          "人",
+          "口",
+          "心"
+      ],
+      "answer": "人",
+      "steps": [
+          "「信」左邊是單人旁（亻），部首是「人」部。"
+      ]
+  },
+  {
+      "id": "c50",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "部首認識",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「思考」的「思」字，它的部首是什麼？",
+      "options": [
+          "田",
+          "心",
+          "口",
+          "十"
+      ],
+      "answer": "心",
+      "steps": [
+          "「思」與心理活動有關，部首是「心」部。"
+      ]
+  },
+  {
+      "id": "c51",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "量詞運用",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "選出最適合的量詞：「客廳裏掛著一＿＿＿精緻的時鐘。」",
+      "options": [
+          "個",
+          "條",
+          "張",
+          "陣"
+      ],
+      "answer": "個",
+      "steps": [
+          "時鐘常用量詞「個」或「座」，選項中「個」最適合。"
+      ]
+  },
+  {
+      "id": "c52",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "量詞運用",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "選出最適合的量詞：「校園裏有一＿＿＿高大的木棉樹。」",
+      "options": [
+          "棵",
+          "顆",
+          "朵",
+          "支"
+      ],
+      "answer": "棵",
+      "steps": [
+          "植物、樹木用量詞「棵」；「顆」用於小圓形物體（如一顆珍珠）。"
+      ]
+  },
+  {
+      "id": "c53",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "量詞運用",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "選出最適合的量詞：「天空出現了一＿＿＿七彩的彩虹。」",
+      "options": [
+          "條",
+          "道",
+          "面",
+          "隻"
+      ],
+      "answer": "道",
+      "steps": [
+          "形容彩虹、閃電、光線等常用量詞「道」（一道彩虹）。"
+      ]
+  },
+  {
+      "id": "c54",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "量詞運用",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "選出最適合的量詞：「書桌上放著一＿＿＿新買的字典。」",
+      "options": [
+          "本",
+          "張",
+          "支",
+          "雙"
+      ],
+      "answer": "本",
+      "steps": [
+          "書本、字典用量詞「本」或「冊」。"
+      ]
+  },
+  {
+      "id": "c55",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "量詞運用",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "選出最適合的量詞：「池塘裏游來了一＿＿＿小鴨子。」",
+      "options": [
+          "群",
+          "陣",
+          "座",
+          "輛"
+      ],
+      "answer": "群",
+      "steps": [
+          "多隻聚在一起的動物用量詞「群」（一群小鴨子）。"
+      ]
+  },
+  {
+      "id": "c56",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "近義／反義詞",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「勇敢」的反義詞是什麼？",
+      "options": [
+          "堅強",
+          "膽小",
+          "誠實",
+          "大方"
+      ],
+      "answer": "膽小",
+      "steps": [
+          "「勇敢」指不怕危險；相反是「膽小／怯懦」。"
+      ]
+  },
+  {
+      "id": "c57",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "近義／反義詞",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「整潔」的反義詞是什麼？",
+      "options": [
+          "乾淨",
+          "凌亂",
+          "美麗",
+          "安靜"
+      ],
+      "answer": "凌亂",
+      "steps": [
+          "「整潔」指整齊清潔；相反是「凌亂／骯髒」。"
+      ]
+  },
+  {
+      "id": "c58",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "近義／反義詞",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「著名」的近義詞是什麼？",
+      "options": [
+          "普通",
+          "出名",
+          "特別",
+          "神秘"
+      ],
+      "answer": "出名",
+      "steps": [
+          "「著名」和「出名／聞名」意思相近。"
+      ]
+  },
+  {
+      "id": "c59",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "近義／反義詞",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「立刻」的近義詞是什麼？",
+      "options": [
+          "慢慢",
+          "馬上",
+          "將來",
+          "剛才"
+      ],
+      "answer": "馬上",
+      "steps": [
+          "「立刻」和「馬上／立即」都表示時間很短、即時發生。"
+      ]
+  },
+  {
+      "id": "c60",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "近義／反義詞",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「珍惜」的反義詞是什麼？",
+      "options": [
+          "愛護",
+          "浪費",
+          "重視",
+          "保留"
+      ],
+      "answer": "浪費",
+      "steps": [
+          "「珍惜」指愛惜重視；相反是隨意「浪費／糟蹋」。"
+      ]
+  },
+  {
+      "id": "c61",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "成語故事",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "《畫蛇添足》這個成語比喻什麼？",
+      "options": [
+          "畫畫技巧很高超",
+          "做多餘的事反而弄巧成拙",
+          "蛇跑得像長了腳一樣快",
+          "做人要互相幫助"
+      ],
+      "answer": "做多餘的事反而弄巧成拙",
+      "steps": [
+          "蛇本來沒有腳，硬加上腳反而輸掉比賽，比喻多此一舉。"
+      ]
+  },
+  {
+      "id": "c62",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "成語故事",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "《井底之蛙》比喻怎樣的人？",
+      "options": [
+          "很會游泳的人",
+          "見識淺薄、自以為是的人",
+          "住在鄉下的人",
+          "勇敢探索世界的人"
+      ],
+      "answer": "見識淺薄、自以為是的人",
+      "steps": [
+          "井底的青蛙只看見井口那麼大的天空，比喻眼界狹窄、見識短淺的人。"
+      ]
+  },
+  {
+      "id": "c63",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "成語故事",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "《亡羊補牢》告訴我們什麼道理？",
+      "options": [
+          "羊不見了就不要再找",
+          "出了錯只要及時補救，還不算晚",
+          "一定要養很多隻羊",
+          "不要把羊放進羊圈"
+      ],
+      "answer": "出了錯只要及時補救，還不算晚",
+      "steps": [
+          "「亡」是丟失，「牢」是羊圈；發現漏洞後及時修補，可避免更大損失。"
+      ]
+  },
+  {
+      "id": "c64",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "成語故事",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「同學們＿＿＿地聽老師講故事，連下課鈴聲也沒有聽見。」橫線上應填哪個成語？",
+      "options": [
+          "三心兩意",
+          "專心致志",
+          "東張西望",
+          "垂頭喪氣"
+      ],
+      "answer": "專心致志",
+      "steps": [
+          "「專心致志」形容非常專心，把心思全放在一件事上。"
+      ]
+  },
+  {
+      "id": "c65",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "多音字辨析",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "下列哪個詞語中的「行」字，讀音與「銀行」的「行」相同？（粵語：hong4／普通話：háng）",
+      "options": [
+          "步行",
+          "行動",
+          "行業",
+          "旅行"
+      ],
+      "answer": "行業",
+      "steps": [
+          "「銀行」、「行業」中的「行」讀作 hong4（háng）；「步行」、「行動」、「旅行」讀作 hang4（xíng）。"
+      ]
+  },
+  {
+      "id": "c66",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "多音字辨析",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "下列哪個詞語中的「長」字，讀音與「長大」的「長」相同？（粵語：zoeng2／普通話：zhǎng）",
+      "options": [
+          "長短",
+          "長江",
+          "班長",
+          "長處"
+      ],
+      "answer": "班長",
+      "steps": [
+          "「長大」、「班長」中的「長」表示成長或領導者（zoeng2 / zhǎng）。"
+      ]
+  },
+  {
+      "id": "c67",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "量詞填充",
+      "type": "text",
+      "inComprehensive": false,
+      "prompt": "在橫線上填上合適的量詞：「一＿＿＿大象正在河邊喝水。」（只需填寫 1 個字）",
+      "answers": [
+          "頭",
+          "隻"
+      ],
+      "placeholder": "輸入量詞",
+      "steps": [
+          "大象、牛、獅子等較大型動物常用「頭」或「隻」。"
+      ]
+  },
+  {
+      "id": "c68",
+      "strand": "vocab",
+      "strandLabel": "字詞與語基",
+      "topic": "量詞填充",
+      "type": "text",
+      "inComprehensive": false,
+      "prompt": "在橫線上填上合適的量詞：「媽媽給我買了一＿＿＿新運動鞋。」（只需填寫 1 個字）",
+      "answers": [
+          "雙",
+          "對"
+      ],
+      "placeholder": "輸入量詞",
+      "steps": [
+          "成對穿的鞋、襪、手套常用量詞「雙」或「對」。"
+      ]
+  },
+  {
+      "id": "c69",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "標點符號",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "書名《西遊記》應該用什麼標點符號標示？",
+      "options": [
+          "引號「」",
+          "括號（）",
+          "書名號《》",
+          "頓號、"
+      ],
+      "answer": "書名號《》",
+      "steps": [
+          "書籍、文章、報刊、電影的名稱都要用書名號《》標示。"
+      ]
+  },
+  {
+      "id": "c70",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "標點符號",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「今天的景色真是太美了□」句末「□」應填上什麼標點符號？",
+      "options": [
+          "？",
+          "！",
+          "、",
+          "："
+      ],
+      "answer": "！",
+      "steps": [
+          "這是一句表達讚歎情感的感嘆句，句末應用感嘆號「！」。"
+      ]
+  },
+  {
+      "id": "c71",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "標點符號",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「文具店裏有鉛筆□橡皮擦□直尺和間尺。」句中「□」應填什麼？",
+      "options": [
+          "，",
+          "、",
+          "。",
+          "；"
+      ],
+      "answer": "、",
+      "steps": [
+          "並列詞語之間要用頓號「、」隔開。"
+      ]
+  },
+  {
+      "id": "c72",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "標點符號",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "下列哪一句的引號使用正確？",
+      "options": [
+          "老師說：「明天要去旅行。」",
+          "老師說「：明天要去旅行」。",
+          "老師說：「明天要去旅行」。",
+          "老師說，明天要去旅行：「」"
+      ],
+      "answer": "老師說：「明天要去旅行。」",
+      "steps": [
+          "完整引述別人說話，句末句號「。」應放在引號「」裏面。"
+      ]
+  },
+  {
+      "id": "c73",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "標點符號",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「請問這裏是圖書館嗎□」句末「□」應填什麼標點符號？",
+      "options": [
+          "。",
+          "！",
+          "？",
+          "、"
+      ],
+      "answer": "？",
+      "steps": [
+          "「……嗎」是疑問句，句末應用問號「？」。"
+      ]
+  },
+  {
+      "id": "c74",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "關聯詞運用",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「＿＿＿明天下大雨，我們＿＿＿取消郊遊活動。」",
+      "options": [
+          "因為……所以……",
+          "如果……就……",
+          "雖然……但是……",
+          "不但……而且……"
+      ],
+      "answer": "如果……就……",
+      "steps": [
+          "前半句提出假設情況「明天下大雨」，後半句是結果，屬假設關係。"
+      ]
+  },
+  {
+      "id": "c75",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "關聯詞運用",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「＿＿＿堅持每天練習寫字，字體＿＿＿會越來越工整。」",
+      "options": [
+          "只要……就……",
+          "雖然……但是……",
+          "因為……所以……",
+          "不是……而是……"
+      ],
+      "answer": "只要……就……",
+      "steps": [
+          "「堅持練習」是條件，「字體工整」是結果，屬條件關係「只要……就……」。"
+      ]
+  },
+  {
+      "id": "c76",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "關聯詞運用",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「這個書包＿＿＿輕便，＿＿＿非常耐用。」",
+      "options": [
+          "雖然……但是……",
+          "既……又……",
+          "因為……所以……",
+          "如果……就……"
+      ],
+      "answer": "既……又……",
+      "steps": [
+          "「輕便」與「耐用」是同時具備的兩個優點，屬並列關係「既……又……」。"
+      ]
+  },
+  {
+      "id": "c77",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "關聯詞運用",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「這件毛衣不是媽媽買的，＿＿＿阿姨親手織的。」",
+      "options": [
+          "而且",
+          "所以",
+          "而是",
+          "但是"
+      ],
+      "answer": "而是",
+      "steps": [
+          "「不是……而是……」表示否定前者、肯定後者。"
+      ]
+  },
+  {
+      "id": "c78",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "關聯詞運用",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「＿＿＿風浪很大，漁民＿＿＿勇敢地出海捕魚。」",
+      "options": [
+          "雖然……但是……",
+          "因為……所以……",
+          "只要……就……",
+          "如果……就……"
+      ],
+      "answer": "雖然……但是……",
+      "steps": [
+          "前後句意思轉折，應使用「雖然……但是……」。"
+      ]
+  },
+  {
+      "id": "c79",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "修辭手法",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「彎彎的月亮好像一隻小船掛在夜空。」這句運用了什麼修辭手法？",
+      "options": [
+          "擬人",
+          "比喻",
+          "排比",
+          "誇張"
+      ],
+      "answer": "比喻",
+      "steps": [
+          "用「好像」把「月亮」比作「小船」，是「比喻」（明喻）。"
+      ]
+  },
+  {
+      "id": "c80",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "修辭手法",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「小鳥在樹枝上快樂地唱著早安歌。」這句運用了什麼修辭手法？",
+      "options": [
+          "比喻",
+          "擬人",
+          "設問",
+          "反問"
+      ],
+      "answer": "擬人",
+      "steps": [
+          "把小鳥寫成會「快樂地唱早安歌」，賦予人的行為，是「擬人」。"
+      ]
+  },
+  {
+      "id": "c81",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "修辭手法",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「公園裏的花兒真多，有紅的，有黃的，有白的，有紫的。」這句運用了什麼修辭手法？",
+      "options": [
+          "比喻",
+          "擬人",
+          "排比",
+          "誇張"
+      ],
+      "answer": "排比",
+      "steps": [
+          "連續使用三個以上結構相同（有……的）句式，增強氣勢，是「排比」。"
+      ]
+  },
+  {
+      "id": "c82",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "修辭手法",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「天上的白雲彷彿一團團軟綿綿的棉花糖。」這句運用了什麼修辭手法？",
+      "options": [
+          "擬人",
+          "比喻",
+          "反問",
+          "排比"
+      ],
+      "answer": "比喻",
+      "steps": [
+          "用「彷彿」把「白雲」比作「棉花糖」，是「比喻」。"
+      ]
+  },
+  {
+      "id": "c83",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "修辭手法",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「微風輕輕地撫摸著我的臉龐。」這句運用了什麼修辭手法？",
+      "options": [
+          "比喻",
+          "擬人",
+          "排比",
+          "設問"
+      ],
+      "answer": "擬人",
+      "steps": [
+          "「撫摸」是人的動作，把微風寫成會撫摸臉龐，是「擬人」。"
+      ]
+  },
+  {
+      "id": "c84",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "修辭手法",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「浪費食物不是不對的嗎？」這句運用了什麼修辭手法？",
+      "options": [
+          "比喻",
+          "擬人",
+          "反問",
+          "排比"
+      ],
+      "answer": "反問",
+      "steps": [
+          "用疑問句式表達肯定的意思（浪費食物是不對的），問而無須回答，是「反問」。"
+      ]
+  },
+  {
+      "id": "c85",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "擴寫句子",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "把「小狗睡覺。」擴寫成最生動具體的句子：",
+      "options": [
+          "小狗睡覺了。",
+          "懶洋洋的小狗在溫暖的太陽底下呼呼大睡。",
+          "小狗在睡。",
+          "太陽下的小狗。"
+      ],
+      "answer": "懶洋洋的小狗在溫暖的太陽底下呼呼大睡。",
+      "steps": [
+          "加入了形容詞（懶洋洋）、地點（在溫暖的太陽底下）和情態（呼呼大睡）。"
+      ]
+  },
+  {
+      "id": "c86",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "擴寫句子",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "把「同學們打掃課室。」擴寫成更具體的句子，哪句最恰當？",
+      "options": [
+          "同學們打掃。",
+          "放學後，熱心的同學們分工合作地打掃整潔的課室。",
+          "課室被同學們打掃。",
+          "同學們打掃課室和操場。"
+      ],
+      "answer": "放學後，熱心的同學們分工合作地打掃整潔的課室。",
+      "steps": [
+          "加入了時間（放學後）、人物特點（熱心）和動作方式（分工合作地）。"
+      ]
+  },
+  {
+      "id": "c87",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "病句修改",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "下列哪一個句子「沒有」語病（最通順合理）？",
+      "options": [
+          "我昨天看了一場非常有趣的電影。",
+          "我昨天看了一隻非常有趣的電影。",
+          "電影被我昨天非常有趣地看了。",
+          "我非常有趣昨天看了一場電影。"
+      ],
+      "answer": "我昨天看了一場非常有趣的電影。",
+      "steps": [
+          "電影的量詞應用「場」或「部」，語序「時間＋主語＋動詞＋賓語」最通順。"
+      ]
+  },
+  {
+      "id": "c88",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "病句修改",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "找出有語病的句子：「這件事令我感到非常很開心。」應怎樣修改？",
+      "options": [
+          "刪去「非常」或「很」其中一個",
+          "把「感到」改為「看見」",
+          "把「開心」改為「高興」",
+          "不需要修改"
+      ],
+      "answer": "刪去「非常」或「很」其中一個",
+      "steps": [
+          "「非常」和「很」意思重複，只能保留其中一個。"
+      ]
+  },
+  {
+      "id": "c89",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "病句修改",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "下列哪一句最通順？",
+      "options": [
+          "操場上飄揚著鮮豔的紅旗。",
+          "鮮豔的操場上飄揚著紅旗。",
+          "紅旗飄揚在鮮豔的操場上。",
+          "操場上鮮豔的紅旗在游泳。"
+      ],
+      "answer": "操場上飄揚著鮮豔的紅旗。",
+      "steps": [
+          "「鮮豔」應該用來形容「紅旗」，而不是形容「操場」。"
+      ]
+  },
+  {
+      "id": "c90",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "句式轉換",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "把「妹妹吃完了桌上的蘋果。」改寫成「把」字句：",
+      "options": [
+          "桌上的蘋果把妹妹吃完了。",
+          "妹妹把桌上的蘋果吃完了。",
+          "妹妹吃完把桌上的蘋果了。",
+          "把妹妹桌上的蘋果吃完了。"
+      ],
+      "answer": "妹妹把桌上的蘋果吃完了。",
+      "steps": [
+          "「把」字句結構：主語（妹妹）＋ 把 ＋ 賓語（桌上的蘋果）＋ 動作（吃完了）。"
+      ]
+  },
+  {
+      "id": "c91",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "句式轉換",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "把「大風吹倒了路旁的小樹。」改寫成「被」字句：",
+      "options": [
+          "路旁的小樹被大風吹倒了。",
+          "大風被路旁的小樹吹倒了。",
+          "被大風吹倒了路旁的小樹。",
+          "路旁的小樹把大風吹倒了。"
+      ],
+      "answer": "路旁的小樹被大風吹倒了。",
+      "steps": [
+          "「被」字句結構：受事者（路旁的小樹）＋ 被 ＋ 施事者（大風）＋ 動作（吹倒了）。"
+      ]
+  },
+  {
+      "id": "c92",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "標點符號",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「我的興趣很廣泛□包括畫畫□游泳和彈鋼琴。」句中兩個「□」應分別填什麼？",
+      "options": [
+          "， / 、",
+          "： / 、",
+          "。 / ，",
+          "、 / ，"
+      ],
+      "answer": "， / 、",
+      "steps": [
+          "「我的興趣很廣泛」後用逗號「，」；「畫畫」與「游泳」是並列詞語，用頓號「、」。"
+      ]
+  },
+  {
+      "id": "c93",
+      "strand": "grammar",
+      "strandLabel": "標點與句式",
+      "topic": "關聯詞運用",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「＿＿＿天氣多麼寒冷，清潔工人＿＿＿準時出來工作。」",
+      "options": [
+          "無論……都……",
+          "因為……所以……",
+          "如果……就……",
+          "不但……而且……"
+      ],
+      "answer": "無論……都……",
+      "steps": [
+          "表示在任何條件下結果都不變，應用「無論……都……」。"
+      ]
+  },
+  {
+      "id": "c94",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "規範書面語",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "把粵語口語「我返到屋企喇！」改寫成規範書面語，哪句最恰當？",
+      "options": [
+          "我回到家裏了！",
+          "我返去屋企了！",
+          "我回去屋企啦！",
+          "我到了屋子了！"
+      ],
+      "answer": "我回到家裏了！",
+      "steps": [
+          "「返到」書面語是「回到」；「屋企」是「家裏」；「喇」是「了」。"
+      ]
+  },
+  {
+      "id": "c95",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "規範書面語",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "下列哪個詞語屬於規範書面語？",
+      "options": [
+          "傾計",
+          "聊天",
+          "睇戲",
+          "行街"
+      ],
+      "answer": "聊天",
+      "steps": [
+          "「傾計」書面語是「聊天／談話」，「睇戲」是「看電影」，「行街」是「逛街」。"
+      ]
+  },
+  {
+      "id": "c96",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "規範書面語",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「出面落緊大雨，記得拎遮呀！」改寫成規範書面語：",
+      "options": [
+          "外面正在下大雨，記得帶雨傘啊！",
+          "出面落緊大雨，記得帶傘啊！",
+          "外面正在落大雨，記得拿遮啊！",
+          "外面下雨了，記得拎遮！"
+      ],
+      "answer": "外面正在下大雨，記得帶雨傘啊！",
+      "steps": [
+          "「出面」→「外面」、「落緊」→「正在下」、「拎遮」→「帶雨傘」。"
+      ]
+  },
+  {
+      "id": "c97",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "規範書面語",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「我好鍾意食媽媽煮嘅飯。」改寫成規範書面語：",
+      "options": [
+          "我很喜歡吃媽媽煮的飯菜。",
+          "我好喜歡食媽媽煮的飯。",
+          "我很鍾意吃媽媽做的飯。",
+          "我喜歡食媽媽煮嘅飯。"
+      ],
+      "answer": "我很喜歡吃媽媽煮的飯菜。",
+      "steps": [
+          "「好鍾意」→「很喜歡」、「食」→「吃」、「嘅」→「的」。"
+      ]
+  },
+  {
+      "id": "c98",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "規範書面語",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「唔該借問聲，洗手間喺邊度呀？」改寫成規範書面語：",
+      "options": [
+          "請問，洗手間在哪裏？",
+          "唔該，洗手間在邊度？",
+          "借問聲，洗手間在何處呀？",
+          "請問，洗手間喺哪裏？"
+      ],
+      "answer": "請問，洗手間在哪裏？",
+      "steps": [
+          "「唔該借問聲」→「請問」、「喺邊度」→「在哪裏」。"
+      ]
+  },
+  {
+      "id": "c99",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "規範書面語",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「呢條問題好容易，我一眼就睇明。」改寫成規範書面語：",
+      "options": [
+          "這道題目很容易，我一看就明白了。",
+          "呢條問題很容易，我一眼就看明。",
+          "這條問題好容易，我一看就睇明。",
+          "這道問題好簡單，我一眼就明。"
+      ],
+      "answer": "這道題目很容易，我一看就明白了。",
+      "steps": [
+          "「呢條」→「這道」、「好」→「很」、「睇明」→「看明白」。"
+      ]
+  },
+  {
+      "id": "c100",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "重組句子",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "重組句子：「每天／勤勞的／在／農夫／田裏／耕作」",
+      "options": [
+          "勤勞的農夫每天在田裏耕作。",
+          "農夫在田裏每天勤勞的耕作。",
+          "每天田裏勤勞的農夫在耕作。",
+          "在田裏勤勞的農夫每天耕作。"
+      ],
+      "answer": "勤勞的農夫每天在田裏耕作。",
+      "steps": [
+          "主語（勤勞的農夫）＋ 時間（每天）＋ 地點（在田裏）＋ 動作（耕作）。"
+      ]
+  },
+  {
+      "id": "c101",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "重組句子",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "重組句子：「圖書館／安靜地／同學們／在／看書／裏」",
+      "options": [
+          "同學們在圖書館裏安靜地看書。",
+          "在圖書館裏看書安靜地同學們。",
+          "同學們安靜地看書在圖書館裏。",
+          "圖書館裏同學們在安靜地看書。"
+      ],
+      "answer": "同學們在圖書館裏安靜地看書。",
+      "steps": [
+          "主語（同學們）＋ 地點（在圖書館裏）＋ 情態（安靜地）＋ 動作（看書）。"
+      ]
+  },
+  {
+      "id": "c102",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "重組句子",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "重組句子：「送給／一張／我／媽媽／親手／生日卡／畫了」",
+      "options": [
+          "我親手畫了一張生日卡送給媽媽。",
+          "媽媽送給我一張生日卡親手畫了。",
+          "我送給媽媽親手畫了一張生日卡。",
+          "親手畫了一張生日卡我送給媽媽。"
+      ],
+      "answer": "我親手畫了一張生日卡送給媽媽。",
+      "steps": [
+          "先畫生日卡，再送給媽媽，符合事情發生的先後順序。"
+      ]
+  },
+  {
+      "id": "c103",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "重組句子",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "重組句子：「海面上／慢慢地／太陽／從／升起來」",
+      "options": [
+          "太陽從海面上慢慢地升起來。",
+          "海面上從太陽慢慢地升起來。",
+          "太陽慢慢地升起來從海面上。",
+          "慢慢地從海面上太陽升起來。"
+      ],
+      "answer": "太陽從海面上慢慢地升起來。",
+      "steps": [
+          "主語（太陽）＋ 處所（從海面上）＋ 情態（慢慢地）＋ 動詞（升起來）。"
+      ]
+  },
+  {
+      "id": "c104",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "重組句子",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "重組句子：「一隻／草地上／可愛的／正在／小兔／跳來跳去／在」",
+      "options": [
+          "一隻可愛的小兔正在草地上跳來跳去。",
+          "草地上在跳來跳去一隻可愛的小兔。",
+          "一隻可愛的小兔跳來跳去正在草地上。",
+          "正在草地上跳來跳去一隻可愛的小兔。"
+      ],
+      "answer": "一隻可愛的小兔正在草地上跳來跳去。",
+      "steps": [
+          "主語（一隻可愛的小兔）＋ 正在 ＋ 地點（草地上）＋ 動作（跳來跳去）。"
+      ]
+  },
+  {
+      "id": "c105",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "排句成段",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "排句成段：\n(1) 接著，我刷牙洗臉，換上整齊的校服。\n(2) 每天早上，鬧鐘一響，我便立刻起床。\n(3) 最後，我背起書包，高高興興地上學去。\n(4) 然後，我坐在餐桌旁吃媽媽準備的早餐。",
+      "options": [
+          "(2) → (1) → (4) → (3)",
+          "(1) → (2) → (4) → (3)",
+          "(2) → (4) → (1) → (3)",
+          "(2) → (1) → (3) → (4)"
+      ],
+      "answer": "(2) → (1) → (4) → (3)",
+      "steps": [
+          "按時間順序：起床(2) → 刷牙換校服(1) → 吃早餐(4) → 上學(3)。"
+      ]
+  },
+  {
+      "id": "c106",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "排句成段",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "排句成段：\n(1) 過了幾天，種子發芽了，長出兩片嫩綠的小葉子。\n(2) 我在花盆裏放進泥土，並種下一顆綠豆。\n(3) 我非常開心，期待它快點長大。\n(4) 之後，我每天都定時給它澆水。",
+      "options": [
+          "(2) → (4) → (1) → (3)",
+          "(2) → (1) → (4) → (3)",
+          "(4) → (2) → (1) → (3)",
+          "(1) → (2) → (4) → (3)"
+      ],
+      "answer": "(2) → (4) → (1) → (3)",
+      "steps": [
+          "播種(2) → 每天澆水(4) → 發芽長葉(1) → 開心期待(3)。"
+      ]
+  },
+  {
+      "id": "c107",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "排句成段",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "排句成段：\n(1) 突然，天空烏雲密布，下起傾盆大雨。\n(2) 星期天，爸爸帶我去郊外放風箏。\n(3) 我們只好收起風箏，趕快跑進涼亭避雨。\n(4) 起初天氣晴朗，微風吹得風箏飛得高高的。",
+      "options": [
+          "(2) → (4) → (1) → (3)",
+          "(2) → (1) → (4) → (3)",
+          "(4) → (2) → (1) → (3)",
+          "(1) → (2) → (4) → (3)"
+      ],
+      "answer": "(2) → (4) → (1) → (3)",
+      "steps": [
+          "交代時間地點(2) → 起初晴朗(4) → 突然下雨(1) → 收風箏避雨(3)。"
+      ]
+  },
+  {
+      "id": "c108",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "排句成段",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "排句成段：\n(1) 他急忙跑上前，扶起那位跌倒的老伯伯。\n(2) 老伯伯站起來後，連聲向志明道謝。\n(3) 放學回家的路上，志明看見一位老伯伯不小心滑倒了。\n(4) 志明笑著說：「不用客氣，這是我應該做的。」",
+      "options": [
+          "(3) → (1) → (2) → (4)",
+          "(1) → (3) → (2) → (4)",
+          "(3) → (2) → (1) → (4)",
+          "(3) → (1) → (4) → (2)"
+      ],
+      "answer": "(3) → (1) → (2) → (4)",
+      "steps": [
+          "看見滑倒(3) → 跑上前扶起(1) → 道謝(2) → 回應不用客氣(4)。"
+      ]
+  },
+  {
+      "id": "c109",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "段意理解",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "概括段意：「長頸鹿有著長長的脖子，這讓牠能輕鬆吃到高樹上的嫩葉；牠的腿也很修長，奔跑起來速度很快，能躲避獅子的追捕。」",
+      "options": [
+          "介紹長頸鹿長脖子和長腿的功用。",
+          "說明獅子為什麼喜歡追捕長頸鹿。",
+          "介紹高樹上的嫩葉有多美味。",
+          "比較長頸鹿和獅子的身高。"
+      ],
+      "answer": "介紹長頸鹿長脖子和長腿的功用。",
+      "steps": [
+          "全段分別說明長頸鹿「長脖子」幫助吃樹葉，「長腿」幫助奔跑逃生。"
+      ]
+  },
+  {
+      "id": "c110",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "段意理解",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "概括段意：「水是生命之源。人類每天需要喝水來維持身體健康；農夫需要水來灌溉農作物；工廠也需要水來清洗和冷卻機器。」",
+      "options": [
+          "水在日常生活、農業和工業上都非常重要。",
+          "只有農夫才需要大量的水。",
+          "工廠會污染乾淨的食水。",
+          "人類每天要喝八杯水。"
+      ],
+      "answer": "水在日常生活、農業和工業上都非常重要。",
+      "steps": [
+          "首句「水是生命之源」是中心句，後文舉例說明水在不同領域的重要用途。"
+      ]
+  },
+  {
+      "id": "c111",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "段意理解",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "概括段意：「小螞蟻雖然體型很小，但牠們非常團結。當發現一塊大麵包碎時，一隻螞蟻搬不動，就會找來同伴一起齊心協力把它搬回洞穴。」",
+      "options": [
+          "讚揚小螞蟻體型雖小卻懂得團結合作。",
+          "介紹小螞蟻最喜歡吃麵包碎。",
+          "說明麵包碎比螞蟻重很多。",
+          "指出螞蟻洞穴在泥土裏面。"
+      ],
+      "answer": "讚揚小螞蟻體型雖小卻懂得團結合作。",
+      "steps": [
+          "通過「搬麵包碎」的例子，突出小螞蟻「團結合作」的精神。"
+      ]
+  },
+  {
+      "id": "c112",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "段意理解",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "概括段意：「踏入圖書館，大家都會自覺把腳步放輕，說話也壓低聲音，生怕打擾到正在專心閱讀的同學。」",
+      "options": [
+          "圖書館裏的讀者都能遵守安靜的規則。",
+          "圖書館裏有很多有趣的書本。",
+          "圖書館的地板很滑，走路要小心。",
+          "同學們在圖書館裏大聲聊天。"
+      ],
+      "answer": "圖書館裏的讀者都能遵守安靜的規則。",
+      "steps": [
+          "「放輕腳步」、「壓低聲音」、「生怕打擾別人」都表現出讀者守秩序、保持安靜。"
+      ]
+  },
+  {
+      "id": "c113",
+      "strand": "paragraph",
+      "strandLabel": "段落與書面語",
+      "topic": "規範書面語",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "「今日好熱呀，我成身都係汗。」改寫成規範書面語：",
+      "options": [
+          "今天很熱啊，我全身都是汗水。",
+          "今日好熱啊，我全身都是汗。",
+          "今天好熱呀，我成身都係汗。",
+          "今天很熱，我半身都是汗。"
+      ],
+      "answer": "今天很熱啊，我全身都是汗水。",
+      "steps": [
+          "「今日」→「今天」、「好熱」→「很熱」、「成身」→「全身」。"
+      ]
+  },
+  {
+      "id": "c114",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（三）",
+      "passageId": "p3",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "以前大熊每次偷吃蜂蜜時，會有什麼下場？",
+      "options": [
+          "被小蜜蜂追得滿山跑",
+          "被小蜜蜂送給一罐蜂蜜",
+          "跌進河裏的泥地",
+          "和小蜜蜂一起跳舞"
+      ],
+      "answer": "被小蜜蜂追得滿山跑",
+      "steps": [
+          "第 1 段寫道：「結果每次都被蜜蜂追得滿山跑。」"
+      ]
+  },
+  {
+      "id": "c115",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（三）",
+      "passageId": "p3",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "為什麼小蜜蜂的蜂巢會掉到泥地裏？",
+      "options": [
+          "因為大熊把它推倒了",
+          "因為被暴風雨吹落了",
+          "因為樹枝太細折斷了",
+          "因為蜂蜜太重了"
+      ],
+      "answer": "因為被暴風雨吹落了",
+      "steps": [
+          "第 2 段清楚指出：「暴風雨把蜜蜂的蜂巢吹落到河邊的泥地裏。」"
+      ]
+  },
+  {
+      "id": "c116",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（三）",
+      "passageId": "p3",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "第 2 段中的「小心翼翼」是什麼意思？",
+      "options": [
+          "非常粗心大意",
+          "非常謹慎小心，生怕弄壞",
+          "動作非常迅速",
+          "感到十分害怕"
+      ],
+      "answer": "非常謹慎小心，生怕弄壞",
+      "steps": [
+          "大熊怕弄壞蜂巢，所以動作非常輕柔謹慎，這就是「小心翼翼」。"
+      ]
+  },
+  {
+      "id": "c117",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（三）",
+      "passageId": "p3",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "大熊幫助小蜜蜂後，小蜜蜂怎樣報答他？",
+      "options": [
+          "每天送他一小罐香甜的蜂蜜",
+          "幫他尋找樹上的果實",
+          "送給他一個新蜂巢",
+          "每天陪他去河邊游泳"
+      ],
+      "answer": "每天送他一小罐香甜的蜂蜜",
+      "steps": [
+          "第 3 段寫道：「從此每天都會送給他一小罐香甜的蜂蜜」。"
+      ]
+  },
+  {
+      "id": "c118",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（三）",
+      "passageId": "p3",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "《小蜜蜂與大熊》這個故事想告訴我們什麼道理？",
+      "options": [
+          "蜂蜜是一種很美味的食物",
+          "互相幫助與懂得感恩能建立真誠的友誼",
+          "下雨天不要在森林裏散步",
+          "大熊的力氣比蜜蜂大很多"
+      ],
+      "answer": "互相幫助與懂得感恩能建立真誠的友誼",
+      "steps": [
+          "大熊主動幫忙，蜜蜂懂得感恩分享，雙方因此從敵對變成好朋友。"
+      ]
+  },
+  {
+      "id": "c119",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（四）",
+      "passageId": "p4",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "根據第 2 段，下列哪種做法容易令眼睛疲勞和近視？",
+      "options": [
+          "遠眺綠色植物",
+          "在光線不足的地方看書",
+          "遵守「三個一」原則",
+          "每閱讀三十分鐘休息一次"
+      ],
+      "answer": "在光線不足的地方看書",
+      "steps": [
+          "第 2 段提到在光線不足處看書或長時間近距離看螢幕容易導致眼睛疲勞和近視。"
+      ]
+  },
+  {
+      "id": "c120",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（四）",
+      "passageId": "p4",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "在「三個一」原則中，「胸離桌邊」應該保持多少距離？",
+      "options": [
+          "一尺",
+          "一拳",
+          "一寸",
+          "一米"
+      ],
+      "answer": "一拳",
+      "steps": [
+          "第 3 段寫明：「眼離書本一尺、胸離桌邊一拳、手離筆尖一寸。」"
+      ]
+  },
+  {
+      "id": "c121",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（四）",
+      "passageId": "p4",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "文中建議每閱讀三十分鐘，應該做什麼讓眼睛休息？",
+      "options": [
+          "馬上睡覺",
+          "玩手機遊戲",
+          "遠眺綠色植物",
+          "繼續看下一本書"
+      ],
+      "answer": "遠眺綠色植物",
+      "steps": [
+          "第 3 段建議：「每閱讀三十分鐘，就應該遠眺綠色植物，讓眼睛好好休息。」"
+      ]
+  },
+  {
+      "id": "c122",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（四）",
+      "passageId": "p4",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "第 1 段把眼睛比作「探索世界的重要窗口」，主要是想說明什麼？",
+      "options": [
+          "眼睛像窗戶一樣可以打開",
+          "眼睛對我們認識世界非常重要",
+          "每個人的眼睛形狀都像窗口",
+          "我們要擦乾淨窗戶"
+      ],
+      "answer": "眼睛對我們認識世界非常重要",
+      "steps": [
+          "強調眼睛能讓我們看見風景、閱讀圖書，是非常珍貴的器官。"
+      ]
+  },
+  {
+      "id": "c123",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（四）",
+      "passageId": "p4",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "這篇文章的主要目的是什麼？",
+      "options": [
+          "介紹不同顏色的植物",
+          "教導我們如何愛護眼睛、保護視力",
+          "比較手機和平板電腦的好處",
+          "推薦有趣的圖書"
+      ],
+      "answer": "教導我們如何愛護眼睛、保護視力",
+      "steps": [
+          "全文圍繞保護眼睛的重要性、壞習慣及正確的護眼方法。"
+      ]
+  },
+  {
+      "id": "c124",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（五）",
+      "passageId": "p5",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "中秋節是在農曆的哪一天？",
+      "options": [
+          "正月初一",
+          "五月初五",
+          "八月十五",
+          "九月初九"
+      ],
+      "answer": "八月十五",
+      "steps": [
+          "第 1 段開頭寫明：「農曆八月十五是中華民族的傳統節日——中秋節。」"
+      ]
+  },
+  {
+      "id": "c125",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（五）",
+      "passageId": "p5",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "中秋節又圓又亮的月亮象徵著什麼？",
+      "options": [
+          "學業進步",
+          "一家人團圓美滿",
+          "天氣轉涼",
+          "身體強壯"
+      ],
+      "answer": "一家人團圓美滿",
+      "steps": [
+          "第 1 段寫道：「這一天，月亮又圓又亮，象徵著一家人團圓美滿。」"
+      ]
+  },
+  {
+      "id": "c126",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（五）",
+      "passageId": "p5",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "文中「我」提著的小兔燈籠是誰製作的？",
+      "options": [
+          "爸爸",
+          "媽媽",
+          "爺爺",
+          "弟弟"
+      ],
+      "answer": "爺爺",
+      "steps": [
+          "第 2 段提到：「我和弟弟提著爺爺親手製作的小兔燈籠」。"
+      ]
+  },
+  {
+      "id": "c127",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（五）",
+      "passageId": "p5",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "作者一家在公園賞月時，品嚐了哪些食物？",
+      "options": [
+          "湯圓和茶葉蛋",
+          "月餅和柚子",
+          "粽子和西瓜",
+          "年糕和橙子"
+      ],
+      "answer": "月餅和柚子",
+      "steps": [
+          "第 3 段寫道：「一邊品嚐香甜的月餅和清涼的柚子」。"
+      ]
+  },
+  {
+      "id": "c128",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（五）",
+      "passageId": "p5",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "作者在這個中秋夜有什麼感受？",
+      "options": [
+          "覺得很無聊",
+          "感到溫馨而且十分難忘",
+          "覺得天氣太熱了",
+          "害怕聽神話故事"
+      ],
+      "answer": "感到溫馨而且十分難忘",
+      "steps": [
+          "第 3 段結尾寫道：「這個溫馨的中秋夜令我十分難忘。」"
+      ]
+  },
+  {
+      "id": "c129",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（六）",
+      "passageId": "p6",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "小水滴原本住在哪裏？",
+      "options": [
+          "小溪裏",
+          "大海裏",
+          "藍天上",
+          "泥土裏"
+      ],
+      "answer": "大海裏",
+      "steps": [
+          "第 1 段開頭寫道：「在大海裏，住著一顆好奇的小水滴。」"
+      ]
+  },
+  {
+      "id": "c130",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（六）",
+      "passageId": "p6",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "小水滴受到太陽照射後，變成什麼飛上藍天？",
+      "options": [
+          "白雲",
+          "雨點",
+          "水蒸氣",
+          "冰塊"
+      ],
+      "answer": "水蒸氣",
+      "steps": [
+          "第 1 段寫道：「慢慢化作水蒸氣，飛上了藍天。」"
+      ]
+  },
+  {
+      "id": "c131",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（六）",
+      "passageId": "p6",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "在什麼情況下，雲朵裏的小水滴會變成雨點落回大地？",
+      "options": [
+          "太陽曬得更熱時",
+          "氣溫變冷、雲朵變得沉重時",
+          "風吹得很猛烈時",
+          "大海水位升高時"
+      ],
+      "answer": "氣溫變冷、雲朵變得沉重時",
+      "steps": [
+          "第 2 段寫道：「後來氣溫變冷，雲朵變得沉重起來，小水滴便化作雨點，紛紛落回大地。」"
+      ]
+  },
+  {
+      "id": "c132",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（六）",
+      "passageId": "p6",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "雨點落回大地後，做了什麼有益的事？",
+      "options": [
+          "把花草吹倒了",
+          "滋潤了乾渴的泥土和花草",
+          "把大海的水變少了",
+          "把太陽遮住了"
+      ],
+      "answer": "滋潤了乾渴的泥土和花草",
+      "steps": [
+          "第 3 段寫道：「雨點滋潤了乾渴的泥土和花草」。"
+      ]
+  },
+  {
+      "id": "c133",
+      "strand": "reading",
+      "strandLabel": "閱讀理解",
+      "topic": "閱讀理解（六）",
+      "passageId": "p6",
+      "type": "choice",
+      "inComprehensive": false,
+      "prompt": "這篇文章用故事形式介紹了什麼自然現象？",
+      "options": [
+          "四季的變化",
+          "大自然的水循環過程",
+          "植物的生長過程",
+          "海洋裏的魚類"
+      ],
+      "answer": "大自然的水循環過程",
+      "steps": [
+          "文章生動描述了水從大海蒸發成水蒸氣、凝結成雲、降雨再流回大海的循環過程。"
+      ]
   }
 ];
