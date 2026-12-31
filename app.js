@@ -180,7 +180,8 @@ function renderCurrentQuestion() {
             (opt, idx) => `
           <button class="option-btn" data-val="${opt}">
             <span class="opt-letter">${letters[idx]}</span>
-            <span>${opt}</span>
+            <span style="flex:1;">${opt}</span>
+            <span class="tts-btn opt-tts-btn" data-say="${opt}" title="廣東話讀出選項" style="margin-left:auto;padding:4px 10px;font-size:0.85rem;">🔊</span>
           </button>
         `
           )
@@ -235,7 +236,13 @@ function renderCurrentQuestion() {
 
   if (q.type === 'choice') {
     document.querySelectorAll('.option-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
+      btn.addEventListener('click', (e) => {
+        const tts = e.target.closest('.opt-tts-btn');
+        if (tts) {
+          e.stopPropagation();
+          speakText(tts.dataset.say);
+          return;
+        }
         if (state.answered) return;
         state.selectedChoice = btn.dataset.val;
         document.querySelectorAll('.option-btn').forEach((b) => b.classList.remove('selected'));
