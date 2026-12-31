@@ -181,7 +181,7 @@ function renderCurrentQuestion() {
           <button class="option-btn" data-val="${opt}">
             <span class="opt-letter">${letters[idx]}</span>
             <span style="flex:1;">${opt}</span>
-            <span class="tts-btn opt-tts-btn" data-say="${opt}" title="廣東話讀出選項" style="margin-left:auto;padding:4px 10px;font-size:0.85rem;">🔊</span>
+            <span class="tts-btn opt-tts-btn" data-say="${opt}" title="廣東話讀出選項" style="margin-left:auto;padding:4px 10px;font-size:0.85rem;">🔊 讀答案</span>
           </button>
         `
           )
