@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>📚 小三中文樂園 | 香港教育局課程標準</title>
+  <title>📚 小三中文樂園 | 探險闖關・133 題題庫與練字室</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -13,51 +13,123 @@
       <div class="header-inner">
         <div class="brand">
           <h1>📚 小三中文樂園</h1>
-          <p>跟足香港教育局《中國語文教育學習領域課程指引》小三課程</p>
+          <p>香港教育局小三中國語文・邊玩邊學探險島＋133 題題庫與 A4 試卷</p>
         </div>
-        <div class="stats-pills">
-          <div class="stat-pill" title="累積星星">⭐ <span id="starCount">0</span> 粒星</div>
+        <div class="hud-group">
+          <div class="stat-pill" title="累積星星">⭐ <span id="starCount">0</span></div>
           <div class="stat-pill" title="連續答對">🔥 連對 <span id="streakCount">0</span></div>
-          <div class="stat-pill" title="錯題本數目">📕 錯題 <span id="wrongCountBadge">0</span></div>
+          <div class="stat-pill" title="已解鎖徽章">🏅 <span id="badgeCount">0</span>/5</div>
+          <button class="toggle-btn" id="sfxToggleBtn">🔊 音效：開</button>
         </div>
       </div>
     </header>
 
-    <nav class="nav-bar" aria-label="學習模式">
-      <button class="nav-btn active" data-mode="comprehensive">📝 綜合 25 題練習</button>
-      <button class="nav-btn" data-mode="topic">📖 按課題溫習</button>
-      <button class="nav-btn" data-mode="wrong">
-        📕 錯題重溫本 <span class="badge-count" id="navWrongBadge">0</span>
+    <nav class="nav-bar" aria-label="主要功能">
+      <button class="nav-btn active" data-view="map">🗺️ 中文探險地圖</button>
+      <button class="nav-btn" data-view="bank">📝 133 題題庫與列印</button>
+      <button class="nav-btn" data-view="studio">✏️ 自由練字與成語室</button>
+      <button class="nav-btn" data-view="badges">🏅 我的徽章牆</button>
+      <button class="nav-btn" data-view="wrong">
+        📕 錯題重溫 <span class="badge-count" id="wrongBadge">0</span>
       </button>
-      <button class="nav-btn" id="openPrintModalBtn">🖨️ 列印 A4 試卷</button>
     </nav>
 
-    <section id="topicPanel" class="topic-panel hidden">
-      <div class="strand-tabs" id="strandTabs"></div>
-      <div class="notes-card" id="strandNotesCard"></div>
-    </section>
-
-    <main class="workspace">
-      <section class="card" id="questionArea">
-        <!-- 動態載入題目或成績單 -->
+    <main class="main-container">
+      <!-- 1. 中文探險地圖 -->
+      <section id="view-map">
+        <div class="map-hero">
+          <h2>🌟 選擇中文探險島開始冒險！</h2>
+          <p>5 大主題島嶼 × 6 個互動關卡（捉錯別字、拼成語、修辭分類、重組句子、有聲閱讀），答對 5 題即解鎖專屬徽章！</p>
+        </div>
+        <div class="stages-grid" id="stagesGrid"></div>
       </section>
 
-      <aside class="card scratchpad-card">
-        <div class="scratch-header">
-          <h2>✏️ 田字格練字板</h2>
-          <div class="scratch-tools">
-            <button class="color-dot active" data-color="#0f172a" style="background:#0f172a" title="黑色筆"></button>
-            <button class="color-dot" data-color="#0f766e" style="background:#0f766e" title="墨綠筆"></button>
-            <button class="color-dot" data-color="#dc2626" style="background:#dc2626" title="紅色筆"></button>
-            <button class="tool-btn" id="eraserBtn">🧽 擦膠</button>
-            <button class="tool-btn" id="clearCanvasBtn">🧹 清除</button>
+      <!-- 2. 探險闖關作答區 -->
+      <section id="view-play" class="hidden">
+        <div class="arena-card" id="arenaCard"></div>
+      </section>
+
+      <!-- 3. 133 題題庫與列印（完整保留經典練習＋田字格＋A4列印） -->
+      <section id="view-bank" class="hidden">
+        <div class="bank-toolbar">
+          <div class="bank-mode-group">
+            <button class="sub-tab-btn active" data-bank-mode="comprehensive">📝 綜合 25 題練習</button>
+            <button class="sub-tab-btn" data-bank-mode="topic">📖 按課題溫習（全部 133 題）</button>
+          </div>
+          <button class="btn-print" id="openPrintModalBtn">🖨️ 列印 A4 試卷</button>
+        </div>
+
+        <section id="topicPanel" class="topic-panel hidden">
+          <div class="strand-tabs" id="strandTabs"></div>
+          <div class="notes-card" id="strandNotesCard"></div>
+        </section>
+
+        <div class="workspace">
+          <section class="card" id="questionArea">
+            <!-- 動態載入經典 133 題庫題目或成績單 -->
+          </section>
+
+          <aside class="card scratchpad-card">
+            <div class="scratch-header">
+              <h2>✏️ 田字格練字板</h2>
+              <div class="scratch-tools">
+                <button class="color-dot active" data-color="#0f172a" style="background:#0f172a" title="黑色筆"></button>
+                <button class="color-dot" data-color="#0f766e" style="background:#0f766e" title="墨綠筆"></button>
+                <button class="color-dot" data-color="#dc2626" style="background:#dc2626" title="紅色筆"></button>
+                <button class="tool-btn" id="eraserBtn">🧽 擦膠</button>
+                <button class="tool-btn" id="clearCanvasBtn">🧹 清除</button>
+              </div>
+            </div>
+            <canvas id="tianzigeCanvas"></canvas>
+            <p class="scratch-hint">
+              提示：遇到難寫字或錯別字，可以用手指、Apple Pencil 或滑鼠喺田字格練寫正字！
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 4. 自由練字與成語室 -->
+      <section id="view-studio" class="hidden">
+        <div class="studio-grid">
+          <div class="studio-card">
+            <h3>✏️ 田字格臨摹練字板（小三常錯字）</h3>
+            <p class="studio-desc">
+              先喺下面揀一個小三常考難寫字，再跟著淺色描紅底字一筆一畫喺田字格臨摹！
+            </p>
+            <div class="char-picker" id="charPicker"></div>
+            <div class="char-info-bar" id="charInfoBar"></div>
+            <div class="paint-toolbar">
+              <button class="swatch active" data-trace-color="#0f172a" style="background:#0f172a" title="墨黑色"></button>
+              <button class="swatch" data-trace-color="#0f766e" style="background:#0f766e" title="翡翠綠"></button>
+              <button class="swatch" data-trace-color="#dc2626" style="background:#dc2626" title="朱紅色"></button>
+              <button class="swatch" data-trace-color="#2563eb" style="background:#2563eb" title="寶藍色"></button>
+              <button class="btn-secondary" id="ghostToggleBtn">👻 描紅底字：開</button>
+              <button class="btn-secondary" id="speakCharBtn">🔊 讀出字詞</button>
+              <button class="btn-secondary" id="clearTraceCanvasBtn">🧹 清除重寫</button>
+            </div>
+            <div class="trace-canvas-wrap">
+              <canvas id="studioTraceCanvas"></canvas>
+            </div>
+          </div>
+
+          <div class="studio-card">
+            <h3>🏮 成語故事發聲卡</h3>
+            <p class="studio-desc">
+              撳任何一張成語卡，即刻用廣東話讀出成語讀音、意思同例句，邊聽邊記最易入腦！
+            </p>
+            <div class="idiom-cards-grid" id="idiomCardsGrid"></div>
           </div>
         </div>
-        <canvas id="tianzigeCanvas"></canvas>
-        <p style="font-size:0.82rem;color:#64748b;margin-top:8px;">
-          提示：遇到難寫字或錯別字，可以用手指、Apple Pencil 或滑鼠喺田字格練寫正字！
-        </p>
-      </aside>
+      </section>
+
+      <!-- 5. 我的徽章牆 -->
+      <section id="view-badges" class="hidden">
+        <div class="map-hero">
+          <h2>🏅 我的中文成就徽章牆</h2>
+          <p>暢遊 5 大中文探險島，每島答對 5 題以上即可解鎖專屬徽章，集齊成為「小三中文小博士」！</p>
+        </div>
+        <div class="badges-grid" id="badgesGrid"></div>
+      </section>
     </main>
   </div>
 
@@ -66,7 +138,7 @@
     <div class="modal-box">
       <h3>🖨️ 選擇列印 A4 試卷版本</h3>
       <p style="color:#64748b;font-size:0.94rem;">
-        會將「綜合 25 題練習」（連同兩篇閱讀理解文章）排版成整齊的 A4 試卷。
+        會將「綜合 25 題練習」（連同閱讀理解文章）排版成整齊的 A4 試卷。
       </p>
       <div class="modal-actions">
         <button class="btn-primary" id="printStudentBtn">📄 純試題卷（學生做題用，留空答題位）</button>
@@ -79,6 +151,6 @@
   <!-- A4 列印專用區 -->
   <div id="print-area"></div>
 
-  <script type="module" src="app.js"></script>
+  <script type="module" src="./app.js"></script>
 </body>
 </html>
