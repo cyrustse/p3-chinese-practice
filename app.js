@@ -313,12 +313,19 @@ function handleSubmit() {
       : '🎉 答啱喇！做得好好，加 1 粒星！';
 
   fb.innerHTML = `
-    <div class="feedback-title">${isCorrect ? praise : `💡 差少少呀！正確答案係：${formatAnswerText(q)}`}</div>
+    <div class="feedback-title" style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+      <span>${isCorrect ? praise : `💡 差少少呀！正確答案係：${formatAnswerText(q)}`}</span>
+      <button class="tts-btn" id="ttsAnswerBtn" title="廣東話讀答案">🔊 讀答案</button>
+    </div>
     <div><strong>語文解析：</strong></div>
     <ol class="steps-list">
       ${q.steps.map((s) => `<li>${s}</li>`).join('')}
     </ol>
   `;
+
+  document.getElementById('ttsAnswerBtn').addEventListener('click', () => {
+    speakText(`正確答案係：${formatAnswerText(q)}。${q.steps.join('。')}`);
+  });
 
   document.getElementById('submitBtn').classList.add('hidden');
   document.getElementById('nextBtn').classList.remove('hidden');
