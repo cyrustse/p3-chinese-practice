@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>📚 小三中文樂園 | 探險闖關・133 題題庫與練字室</title>
+  <title>📚 小三中文樂園 | 探險闖關・每日 30 題・180 題題庫與練字室</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -13,7 +13,7 @@
       <div class="header-inner">
         <div class="brand">
           <h1>📚 小三中文樂園</h1>
-          <p>香港教育局小三中國語文・邊玩邊學探險島＋133 題題庫與 A4 試卷</p>
+          <p>香港教育局小三中國語文・探險島＋每日 30 題打卡＋180 題題庫與 A4 試卷</p>
         </div>
         <div class="hud-group">
           <div class="stat-pill" title="累積星星">⭐ <span id="starCount">0</span></div>
@@ -26,7 +26,8 @@
 
     <nav class="nav-bar" aria-label="主要功能">
       <button class="nav-btn active" data-view="map">🗺️ 中文探險地圖</button>
-      <button class="nav-btn" data-view="bank">📝 133 題題庫與列印</button>
+      <button class="nav-btn" data-view="daily">📅 每日 30 題</button>
+      <button class="nav-btn" data-view="bank">📝 180 題題庫與列印</button>
       <button class="nav-btn" data-view="studio">✏️ 自由練字與成語室</button>
       <button class="nav-btn" data-view="badges">🏅 我的徽章牆</button>
       <button class="nav-btn" data-view="wrong">
@@ -41,20 +42,21 @@
           <h2>🌟 選擇中文探險島開始冒險！</h2>
           <p>5 大主題島嶼 × 6 個互動關卡（捉錯別字、拼成語、修辭分類、重組句子、有聲閱讀），答對 5 題即解鎖專屬徽章！</p>
         </div>
+        <div id="dailyChallengeCard" class="daily-hero-card"></div>
         <div class="stages-grid" id="stagesGrid"></div>
       </section>
 
-      <!-- 2. 探險闖關作答區 -->
+      <!-- 2. 探險闖關 / 每日 30 題 / 錯題重溫作答區 -->
       <section id="view-play" class="hidden">
         <div class="arena-card" id="arenaCard"></div>
       </section>
 
-      <!-- 3. 133 題題庫與列印（完整保留經典練習＋田字格＋A4列印） -->
+      <!-- 3. 180 題題庫與列印（完整保留經典練習＋田字格＋A4列印） -->
       <section id="view-bank" class="hidden">
         <div class="bank-toolbar">
           <div class="bank-mode-group">
             <button class="sub-tab-btn active" data-bank-mode="comprehensive">📝 綜合 25 題練習</button>
-            <button class="sub-tab-btn" data-bank-mode="topic">📖 按課題溫習（全部 133 題）</button>
+            <button class="sub-tab-btn" data-bank-mode="topic">📖 按課題溫習（全部 180 題）</button>
           </div>
           <button class="btn-print" id="openPrintModalBtn">🖨️ 列印 A4 試卷</button>
         </div>
